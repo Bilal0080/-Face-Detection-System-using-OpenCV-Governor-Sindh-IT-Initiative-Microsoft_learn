@@ -1,0 +1,5 @@
+﻿opencv-python
+numpy
+pillow
+face-recognition-models
+dlib-bin
